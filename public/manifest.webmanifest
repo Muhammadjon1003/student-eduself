@@ -1,0 +1,17 @@
+{
+  "name": "EduSelf — O'yinli o'qish",
+  "short_name": "EduSelf",
+  "description": "Duolingo uslubidagi gamified o'qish platformasi",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5faf5",
+  "theme_color": "#2cc862",
+  "orientation": "portrait",
+  "categories": ["education", "games", "productivity"],
+  "icons": [
+    { "src": "/app-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/app-icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/app-icon.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,1 @@
+UPDATE public.profiles SET is_pro = false, pro_expires_at = NULL WHERE is_pro = true OR pro_expires_at IS NOT NULL;

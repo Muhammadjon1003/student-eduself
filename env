@@ -1,0 +1,8 @@
+VITE_SUPABASE_PROJECT_ID="zdvtboghtdcgpsovivna"
+VITE_SUPABASE_PUBLISHABLE_KEY="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InpkdnRib2dodGRjZ3Bzb3Zpdm5hIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQ3MzM4NzUsImV4cCI6MjEwMDMwOTg3NX0.V7pk8WzFXQBaEPzlTJ42-Ntvdg1KyIHd-DR-nHzY_Xk"
+VITE_SUPABASE_URL="https://zdvtboghtdcgpsovivna.supabase.co"
+
+# Click.uz va Telegram sozlamalari Lovable Cloud secretlarida saqlanadi
+# (CLICK_MERCHANT_ID, CLICK_SERVICE_ID, CLICK_SECRET_KEY, TELEGRAM_BOT_TOKEN).
+# Ular click-checkout / telegram-login-config edge functionlari orqali olinadi.
+# Frontendga hech qanday VITE_CLICK_* yoki VITE_TELEGRAM_* kerak emas.
