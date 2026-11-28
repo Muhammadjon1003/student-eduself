@@ -31,6 +31,7 @@ import MockMilliy from "./pages/MockMilliy.tsx";
 import MockCefr from "./pages/MockCefr.tsx";
 import MockSat from "./pages/MockSat.tsx";
 import MockIelts from "./pages/MockIelts.tsx";
+import ApiDocs from "./pages/ApiDocs.tsx";
 import NotFound from "./pages/NotFound.tsx";
 import PwaInstallBanner from "./components/PwaInstallBanner.tsx";
 import PageLoader from "./components/PageLoader.tsx";
@@ -50,6 +51,9 @@ const PublicRoute = ({ children }: { children: React.ReactNode }) => {
   return <>{children}</>;
 };
 
+const isApiSubdomain =
+  typeof window !== "undefined" && window.location.hostname.startsWith("api.");
+
 const App = () => (
   <QueryClientProvider client={queryClient}>
     <AuthProvider>
@@ -61,8 +65,19 @@ const App = () => (
         <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
           <PwaInstallBanner />
           <Routes>
+            <Route path="/docs" element={<PublicRoute><ApiDocs /></PublicRoute>} />
+            <Route path="/api/docs" element={<PublicRoute><ApiDocs /></PublicRoute>} />
             <Route path="/auth" element={<PublicRoute><Auth /></PublicRoute>} />
-            <Route path="/" element={<ProtectedRoute><Index /></ProtectedRoute>} />
+            <Route
+              path="/"
+              element={
+                isApiSubdomain ? (
+                  <PublicRoute><ApiDocs /></PublicRoute>
+                ) : (
+                  <ProtectedRoute><Index /></ProtectedRoute>
+                )
+              }
+            />
             <Route path="/profile" element={<ProtectedRoute><Profile /></ProtectedRoute>} />
             <Route path="/games" element={<ProtectedRoute><Games /></ProtectedRoute>} />
             <Route path="/test" element={<ProtectedRoute><TestPage /></ProtectedRoute>} />
